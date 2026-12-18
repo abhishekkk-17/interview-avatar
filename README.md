@@ -2,7 +2,7 @@
 
 Practise job interviews out loud. An animated AI interviewer asks you questions in a spoken voice, listens to your answers, scores each one and writes a final report.
 
-**Live demo:** add your Vercel link here after deploying
+**Live demo:** Live demo: https://interview-avatar.vercel.app
 
 ![Interview Avatar](screenshot.png)
 
